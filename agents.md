@@ -92,15 +92,9 @@ Add commands primarily through structured data, not individual pages. See the [d
 
 ## 4. Current Development Priority
 
-As of 10 October 2026, the initial data-driven library, search, navigation, branding, About and Support pages are implemented. The owner has confirmed a real Formspree submission. See the [progress report](docs/progress-report.md) for verification and remaining work.
+As reviewed on 1 December 2026, the initial library, search, navigation, branding, About, Support and contextual command issue reporting are implemented. The owner confirmed an earlier real Formspree submission; full mobile/keyboard and hosted delivery verification remain open.
 
-The next priorities are:
-
-1. Complete manual mobile and responsive testing.
-2. Add contextual “Report an issue” links to command pages.
-3. Expand the library towards approximately 25–30 commands.
-4. Improve test coverage and accessibility where necessary.
-5. Prepare the first public deployment.
+Use the [README Development Roadmap](README.md#development-roadmap) for ordered milestones and the [progress report](docs/progress-report.md) for dated evidence. Next work starts with homepage/content alignment and the candidate `nslookup` entry, followed by launch verification and deployment; the full 25-30-command expansion is a separate milestone.
 
 When working on a task, avoid unnecessarily implementing later roadmap features unless specifically requested.
 
@@ -522,7 +516,7 @@ npm run build
 
 If the repository has relevant automated tests, run them as well.
 
-Support helper tests currently run with `node --test tests/support-form.test.mjs` on Node.js 24.x. There is no `npm test` script. The production build includes TypeScript checking. See the [README](README.md#testing-and-verification) for setup and verification commands.
+Support helper and command-issue context tests (14 across two files) run with `node --test tests/*.test.mjs` on Node.js 24.x. There is no `npm test` script. The production build includes TypeScript checking. See the [README](README.md#testing-and-verification) for setup and verification commands.
 
 Do not claim that checks passed unless they were actually executed successfully.
 

@@ -1,6 +1,6 @@
 # Application Architecture & System Design
 
-Updated **10 October 2026**. This document began as the Stage 2 application plan; it now describes the implemented working tree. The original content-first principle remains. See the [progress report](progress-report.md) for milestones and remaining work.
+Reviewed **1 December 2026**. This document began as the Stage 2 application plan; it now describes the implemented working tree. The original content-first principle remains. See the [progress report](progress-report.md) for dated verification and the [README roadmap](../README.md#development-roadmap) for ordered milestones.
 
 ## V1 Scope
 
@@ -61,7 +61,7 @@ Command data/types live in [commands.ts](../src/data/commands.ts); taxonomy and 
 
 [About](../src/app/about/page.tsx) covers project purpose, features, learning approach, background and future roadmap.
 
-[Support](../src/app/support/page.tsx) passes the public Formspree endpoint to a client form for bugs, feedback, suggestions and documentation corrections. Description and type are required; email and page URL are optional.
+[Support](../src/app/support/page.tsx) renders a client form that reads the public Formspree endpoint for bugs, feedback, suggestions and documentation corrections. Description and type are required; email and page URL are optional.
 
 [Support helpers](../src/lib/support-form.ts) validate input and send JSON directly from the browser to Formspree. There is no AstroBase API route or ticket backend. The submission includes a `_gotcha` honeypot. A request lock and disabled controls prevent concurrent submissions. Status messages cover success, service errors, rate limits, network failures and a 20-second timeout. Inputs reset only after success.
 

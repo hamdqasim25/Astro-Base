@@ -1,6 +1,6 @@
 # Command Data Model
 
-Updated **10 October 2026**. [commands.ts](../src/data/commands.ts) contains the TypeScript types and command dataset. [filters.ts](../src/data/filters.ts) supplies environment, category and difficulty definitions and derives their slug types.
+Reviewed **1 December 2026**. [commands.ts](../src/data/commands.ts) contains the TypeScript types and command dataset. [filters.ts](../src/data/filters.ts) supplies environment, category and difficulty definitions and derives their slug types.
 
 ## Command Structure
 
@@ -104,8 +104,8 @@ There are **six entries with details**, 25 practical examples and 21 output bloc
 
 1. Add a typed entry to `commands.ts` using existing filter slugs.
 2. Choose a stable lowercase URL slug and unique environment/slug pair.
-3. Provide accurate overview, syntax tokens, options where applicable and realistic examples. Include outputs/explanations when useful.
+3. Review syntax against authoritative platform documentation and verify examples where feasible. Provide accurate overview, syntax tokens, options where applicable and realistic examples. Include outputs/explanations when useful.
 4. Check related destinations and keep descriptions beginner-friendly.
-5. Verify library, environment/category listings, search and the detail route. Run the [README checks](../README.md#testing-and-verification).
+5. Verify library, environment/category listings, search, the detail route and contextual issue reporting. Run the [README checks](../README.md#testing-and-verification).
 
-No individual command page, database or new data directory is needed. Extend the schema only when requested functionality requires it. See the [progress report](progress-report.md) for expansion priorities.
+No individual command page, database or new data directory is needed. Extend the schema only when requested functionality requires it. See the [README roadmap](../README.md#development-roadmap) for expansion priorities.
